@@ -1,17 +1,17 @@
-# 法律文件安全脱敏与一键还原工具（v2.1 纯离线单文件版）
+# 法律文件安全脱敏与一键还原工具（v2.2 纯离线单文件版）
 
 > **客户信息不出电脑，照样用 AI 办案。**  
-> 专为律师与法务打造的**零依赖、纯断网可用**单文件浏览器工具：双击即可打开，支持 `.docx` 合同、电子版 `.pdf` 判决书、纯扫描件及混合型 `.pdf` 法院卷宗本地脱敏与一键还原。
+> 专为律师与法务打造的**零依赖、纯断网可用**单文件浏览器工具：双击即可打开，支持 `.docx` 合同、电子版 `.pdf` 判决书、纯扫描件/混合型 `.pdf` 法院卷宗以及**身份证/营业执照等证据图片（JPG/PNG/WEBP）**本地脱敏与一键还原。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Offline: 100%](https://img.shields.io/badge/%E8%BF%90%E8%A1%8C%E6%A8%A1%E5%BC%8F-100%25%20%E7%BA%AF%E6%96%AD%E7%BD%91-brightgreen.svg)](#断网自验方法)
-[![Release](https://img.shields.io/badge/Version-v2.1.0-1B3F7B.svg)](../../releases)
+[![Release](https://img.shields.io/badge/Version-v2.2.0-1B3F7B.svg)](../../releases)
 
 ---
 
 ## 快速开始
 
-1. 前往本仓库右侧 **[Releases](../../releases)** 下载最新压缩包（`【杨律说AI】法律文件安全脱敏工具箱_v2.1_纯离线版.zip`，约 9.4 MB），或直接下载仓库中的 `【点我启动】安全脱敏工具.html`（约 12.8 MB）。
+1. 前往本仓库右侧 **[Releases](../../releases)** 下载最新压缩包（`【杨律说AI】法律文件安全脱敏工具箱_v2.2_纯离线版.zip`，约 9.4 MB），或直接下载仓库中的 `【点我启动】安全脱敏工具.html`（约 12.8 MB）。
 2. 解压后，**双击 `【点我启动】安全脱敏工具.html`**，使用 Chrome / Edge / Safari 等现代浏览器打开即可使用（无需安装软件、无需配置任何开发环境，Windows 与 macOS 通用）。
 3. 详细图文指引见同目录 [一页上手说明.pdf](./一页上手说明.pdf)。
 
